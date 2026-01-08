@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Kosugi+Maru&family=Noticia+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+h1
+{
+    font-family: "Noticia Text", serif; /*Import de la police depuis Google Fonts*/
+    font-weight: 400;
+    font-style: normal;
+
+    font-size: 4em;
+    letter-spacing: 0.1em;
+    color: darkred;
+    text-shadow: 0px 0px 4px darkred;
+    margin-bottom: 0;
+
+    padding-top: 200px;
+}
+
+h2
+{
+    font-family: "Noticia Text", serif;
+    font-weight: 400;
+    font-style: normal;
+
+    font-size: 2em;
+    color: darkred;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.Colonnes
+{
+    padding-right: auto;
+    column-count: 5;
+    column-width: auto;
+    column-rule: 1px solid rgb(221, 210, 210); /*Permet de mettre une ligne entre les colonnes*/
+}
+
+.div1
+{
+    background-image: url("../html.jpg"); /*Image de fond*/
+    background-repeat: no-repeat; /*Ne pas répéter l'image*/
+    background-position: top center; /*Position par défaut par sécurité*/
+    background-size: 60%;
+    background-attachment: fixed; /*L'image de fond reste fixe lors du scroll*/
+
+
+}
+
+.content
+{
+    background-image: url("../content.jpg");
+    background-repeat: no-repeat;
+    background-position: bottom right;
+    /* background-size: minmax(max-content, 200px) minmax()); */
+    
+
+    padding-right: 320px;
+}
